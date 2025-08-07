@@ -1,0 +1,9 @@
+Top 5 IPs:
+109.144.139.253 - 2 requests
+18.232.65.49 - 1 requests
+185.242.226.154 - 1 requests
+
+Top 5 Paths:
+/ - 2 requests
+/favicon.ico - 1 requests
+unknown - 1 requests
